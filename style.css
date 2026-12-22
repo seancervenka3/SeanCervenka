@@ -406,6 +406,58 @@ a {
   font-style: normal;
 }
 
+.analytics-settings {
+  padding-block: 0.5rem;
+}
+
+.analytics-settings button {
+  padding: 0.5rem 0;
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  font: inherit;
+  font-size: 0.85rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.analytics-privacy {
+  position: fixed;
+  z-index: 3;
+  right: 1rem;
+  bottom: 1rem;
+  width: min(24rem, calc(100% - 2rem));
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+  padding: 1rem;
+  border: 1px solid var(--rule);
+  border-radius: 0.2rem;
+  background: var(--ivory);
+  box-shadow: 0 0.25rem 1rem rgb(45 42 40 / 15%);
+  font-size: 0.875rem;
+}
+
+.analytics-privacy h2 {
+  font-size: 1.3rem;
+}
+
+.analytics-privacy p {
+  margin-top: 0.5rem;
+}
+
+.analytics-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.analytics-actions button {
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+}
+
 @media (max-width: 31rem) {
   :root {
     /* The name and navigation sit on separate rows at phone widths. */
