@@ -75,8 +75,8 @@ Previews are separate JPEGs in `assets/` with a longest side of 800 pixels. The 
 | --- | --- |
 | Rugged SystEMS | `rugged-systems-cost-distance-preview.jpg` comes from `Screenshot 2026-08-07 135602.png`. It illustrates the final cost-distance layer. The app used a separate setup for A* routing. The details also link to the supplied Devpost submission and hackathon recording. |
 | Bicycle infrastructure | `madison-bicycle-crashes-preview.jpg` comes from `Madison Crash Density_Final.png`. The gallery has matching previews from `Overall Score.png`, `Quanatative.final.png` (qualitative), and `Quantitative.actual.png`. It links to all four originals and the complete report PDF. |
-| Trails Manager | `trails-manager-web-map-preview.jpg` is cropped to the map on slide 7 of `Apps & APIs.pptx`. The details describe both presentations and link to the supplied `Apps & APIs.pdf` and revised `S123_Sync_PresentationVersion.py`. |
+| Trails Manager | `trails-manager-web-map-preview.jpg` is cropped to the map on slide 7 of `Apps & APIs.pptx`. The details link to `Apps & APIs.pdf`, `Data & Services.pdf`, and `S123_Sync_PresentationVersion.py`. |
 | European Airports | `european-airports-preview.jpg` comes from page 1 of `Airports_Final.pdf`. The full PDF is linked in the details. |
 | Geographic Features of Africa | `geographic-features-of-africa-preview.jpg` comes from page 1 of `FinalAfricaMap(2).pdf`. The full PDF is linked in the details. |
 
-Both original PowerPoint decks stay local through `.gitignore`. Add a link to an approved Data &amp; Services PDF or publicly shared deck when it is ready. A signed-out browser window can verify whether visitors can watch the Drive recording.
+Both original PowerPoint decks stay local through `.gitignore`. A signed-out browser window can verify whether visitors can watch the Drive recording.
